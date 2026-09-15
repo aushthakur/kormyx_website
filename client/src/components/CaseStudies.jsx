@@ -23,39 +23,39 @@ const CaseStudies = () => {
   ];
 
   return (
-    <section id="work" className="py-24 bg-white dark:bg-[#121212] transition-colors duration-300">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div className="max-w-2xl">
-            <h2 className="text-3xl md:text-5xl font-light tracking-tight text-gray-900 dark:text-white mb-6">
+    <section id="work" className="py-24 bg-black text-white transition-colors duration-300">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 text-left">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 text-left">
+          <div className="max-w-2xl text-left">
+            <h2 className="text-3xl md:text-5xl font-light tracking-tight text-white mb-6 text-left">
               Selected Work
             </h2>
-            <p className="text-lg text-gray-600 dark:text-gray-400 font-light">
+            <p className="text-lg text-white/70 font-light text-left">
               We partner with forward-thinking companies to deliver measurable results. Here are a few of our favorite success stories.
             </p>
           </div>
-          <a href="#" className="text-blue-600 hover:text-blue-700 font-medium whitespace-nowrap">
+          <a href="#" className="text-white hover:text-white/70 font-medium whitespace-nowrap text-left">
             View All Case Studies &rarr;
           </a>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
           {cases.map((item, index) => (
-            <a key={index} href="#" className="group block">
-              <div className="relative overflow-hidden rounded-2xl mb-6 aspect-[4/3]">
+            <a key={index} href="#" className="group block text-left">
+              <div className="relative overflow-hidden rounded-2xl mb-6 aspect-[4/3] border border-white/10">
                 <img 
                   src={item.image} 
                   alt={item.title} 
                   className="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300"></div>
+                <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-300"></div>
               </div>
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-sm font-semibold text-gray-900 dark:text-white">{item.client}</span>
-                <span className="w-1 h-1 rounded-full bg-gray-300 dark:bg-gray-700"></span>
-                <span className="text-sm text-gray-500 dark:text-gray-400">{item.category}</span>
+                <span className="text-sm font-semibold text-white">{item.client}</span>
+                <span className="w-1 h-1 rounded-full bg-white/30"></span>
+                <span className="text-sm text-white/60">{item.category}</span>
               </div>
-              <h3 className="text-xl font-medium text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+              <h3 className="text-xl font-medium text-white group-hover:text-white/80 transition-colors text-left">
                 {item.title}
               </h3>
             </a>

@@ -1,0 +1,66 @@
+# Kormyx
+
+> Kormyx is a premier digital engineering, SaaS architecture, high-performance web development, and programmatic SEO agency serving enterprises and high-growth startups across Delhi NCR and Pan-India.
+
+## Overview
+Kormyx engineers high-velocity digital experiences and scalable infrastructure. Unlike traditional design agencies or cheap CMS template shops, Kormyx specializes in custom Next.js 15, React, Node.js, and cloud-native software engineering with sub-150ms TTFB, 95+ Google Lighthouse performance scores, and strict Answer Engine Optimization (AEO) compliance.
+
+- Website: https://kormyx.com
+- Headquartered: Delhi NCR, India (Serving Pan-India & Global Enterprise Clients)
+- Contact: hello@kormyx.com
+- Schedule Consultation: https://kormyx.com/schedule
+- Complete Sitemap: https://kormyx.com/sitemap.xml
+
+---
+
+## Core Services
+
+- [Website Development](https://kormyx.com/services/website-development): Custom Next.js and React full-stack web applications, headless e-commerce, and corporate portals engineered for sub-second load times and high conversion rates.
+- [SaaS Development](https://kormyx.com/services/saas-development): End-to-end multi-tenant SaaS architecture, cloud microservices, REST/GraphQL APIs, PostgreSQL database schemas, and payment integrations (Stripe, Razorpay).
+- [Mobile App Development](https://kormyx.com/services/app-development): Production-grade iOS and Android applications built with React Native and native Swift/Kotlin architectures.
+- [Brand Positioning](https://kormyx.com/services/brand-positioning): Comprehensive brand strategy, identity systems, market whitespace reconnaissance, and conversion copywriting.
+- [Digital Marketing](https://kormyx.com/services/digital-marketing): Omnichannel customer acquisition, performance marketing, and conversion funnel optimization.
+- [Paid Ads & Technical SEO](https://kormyx.com/services/paid-ads-seo): Synergistic closed-loop growth merging high-intent Google Search Ads with compounding programmatic Technical SEO clusters.
+- [Content Creation](https://kormyx.com/services/content-creation): High-fidelity 4K video production, 3D motion graphics, commercial brand photography, and conversion copywriting.
+
+---
+
+## Pricing & Commercial Packages
+
+- [Website Development Under ₹50,000](https://kormyx.com/#packages): Starter Launchpad tier (₹29,999 - ₹49,999) engineered on Next.js 15, tailored for bootstrapped founders and SMBs needing a high-speed alternative to sluggish WordPress themes.
+- [Growth Scaleup Tier](https://kormyx.com/#packages): ₹75,000 - ₹1,50,000 tier for scaling businesses requiring custom CMS, CRM pipelines, advanced analytics, and local search authority.
+- [Enterprise & SaaS MVP](https://kormyx.com/#packages): ₹2,50,000+ tier for venture-backed startups and enterprises requiring full-stack cloud software, multi-tenant databases, authentication, and custom integrations.
+
+---
+
+## Regional Footprint & Master Hubs
+
+- [Delhi NCR Super-Hub](https://kormyx.com/locations/delhi-ncr): Dedicated regional hub covering Gurgaon Cyber City, Noida Sector 62, South Delhi, Connaught Place, Okhla, Dwarka, Faridabad, and Ghaziabad.
+- [Pan-India Master Directory](https://kormyx.com/locations): Programmatic directory covering 31 major tech hubs including Bangalore, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, Jaipur, Chandigarh, Lucknow, Kochi, and Indore.
+
+### Featured Location Hubs
+- [Gurgaon Web Development](https://kormyx.com/locations/gurgaon/website-development): Enterprise software and web engineering for Cyber City and Golf Course Road tech companies.
+- [Noida App Development](https://kormyx.com/locations/noida/app-development): Scalable mobile app engineering for Noida Sector 62 tech parks.
+- [South Delhi Brand Strategy](https://kormyx.com/locations/south-delhi/brand-positioning): Luxury and corporate brand positioning for premium brands.
+- [Bangalore SaaS Engineering](https://kormyx.com/locations/bangalore/saas-development): Deep cloud SaaS architectures for Koramangala and Indiranagar startups.
+- [Mumbai Digital Marketing](https://kormyx.com/locations/mumbai/digital-marketing): High-velocity paid media and growth engines for BKC and Lower Parel enterprises.
+
+---
+
+## Knowledge Base & Engineering Guides (Google & Quora Insights)
+
+- [Website Cost in India Breakdown (2026)](https://kormyx.com/blog/22): The honest difference between cheap ₹15k template sites and high-performance custom platforms.
+- [SEO Ranking Expectations & Timeline](https://kormyx.com/blog/26): Realistic 60-day to 6-month timelines for organic search authority in competitive Indian markets.
+- [Next.js vs WordPress Architecture](https://kormyx.com/blog/32): Technical analysis comparing decoupled React apps against legacy WordPress CMS stacks.
+- [Answer Engine Optimization (AEO) Blueprint](https://kormyx.com/blog/34): Structuring semantic data for ChatGPT, Perplexity, and Google AI Overviews.
+- [Mobile App Tech Stack: Native vs React Native](https://kormyx.com/blog/8): Deciding between Swift/Kotlin and cross-platform React Native for Indian startups.
+- [SaaS Cloud Architecture Playbook](https://kormyx.com/blog/9): Microservices, PostgreSQL indexing, and edge caching for sub-150ms response times.
+- [Definitive Guide to Delhi NCR Web Agencies](https://kormyx.com/blog/7): Evaluation criteria for hiring elite software partners in Delhi, Gurgaon, and Noida.
+
+---
+
+## Technical Specifications
+- Frontend Stack: React 19, Next.js architecture, Tailwind CSS, Vite.
+- Backend & Cloud: Node.js, Express, PostgreSQL, Redis, AWS / Cloudflare Edge CDN.
+- Performance Standard: Lighthouse Score >= 95, TTFB <= 150ms, Strict Core Web Vitals pass.
+- Compliance: Digital Personal Data Protection (DPDP) Act 2023, SSL/TLS, WCAG 2.1 AA accessibility.

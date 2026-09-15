@@ -112,9 +112,9 @@ const BlogPost = () => {
         />
 
         {/* Call to Action */}
-        <div className="mt-24 p-12 border border-white/10 bg-[#0A0A0A] text-center">
-           <h3 className="text-2xl font-light mb-4">Execute this strategy.</h3>
-           <p className="text-white/60 mb-8 max-w-md mx-auto">Kormyx partners with elite brands to engineer high-end digital experiences and growth systems.</p>
+        <div className="mt-24 p-12 border border-white/10 bg-[#0A0A0A] text-left">
+           <h3 className="text-2xl font-light mb-4 text-left">Execute this strategy.</h3>
+           <p className="text-white/60 mb-8 max-w-md text-left">Kormyx partners with elite brands to engineer high-end digital experiences and growth systems.</p>
            <Link to="/" className="inline-block bg-white text-black px-8 py-4 text-sm font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors">
               Partner with Kormyx
            </Link>

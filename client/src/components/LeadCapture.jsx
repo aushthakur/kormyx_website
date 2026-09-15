@@ -24,7 +24,7 @@ const LeadCapture = () => {
       <div className="container">
         <div className="lead-container glass-panel">
           <div className="lead-content">
-            <h2 className="section-title">Check Your <span className="gold-gradient-text">Eligibility</span></h2>
+            <h2 className="section-title">Check Your <span className="text-white">Eligibility</span></h2>
             <p className="lead-description">
               Kormyx works with high-growth enterprises processing over $1M in annual volume. Tell us about your infrastructure to see if we're a match.
             </p>

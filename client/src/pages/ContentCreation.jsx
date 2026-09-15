@@ -75,7 +75,7 @@ const ContentCreation = () => {
       <main className="pb-24">
         
         {/* Hero Section */}
-        <section className="relative w-full min-h-screen flex flex-col justify-center items-center text-center px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
+        <section className="relative w-full min-h-screen flex flex-col justify-center items-start text-left px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
           {/* Background Video */}
           <div className="absolute inset-0 w-full h-full">
             <video 
@@ -90,12 +90,12 @@ const ContentCreation = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent"></div>
           </div>
           
-          <div className="relative z-10 animate-fade-up max-w-5xl mx-auto w-full mt-8 md:mt-0">
-            <p className="text-xs md:text-sm font-bold tracking-[0.3em] uppercase text-white/50 mb-6">Kormyx Production Studios</p>
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter mb-8 leading-[1.1]">
+          <div className="relative z-10 animate-fade-up max-w-5xl mx-auto w-full mt-8 md:mt-0 text-left">
+            <p className="text-xs md:text-sm font-bold tracking-[0.3em] uppercase text-white/50 mb-6 text-left">Kormyx Production Studios</p>
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter mb-8 leading-[1.1] text-left">
               Attention is the <br/> New <span className="font-medium italic pr-2">Currency.</span>
             </h1>
-            <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto font-light leading-relaxed mb-12">
+            <p className="text-lg md:text-xl text-white/70 max-w-2xl font-light leading-relaxed mb-12 text-left">
               Stop blending in. We produce scroll-stopping, cinematic assets designed specifically to capture attention and convert it into revenue.
             </p>
             <button 
@@ -160,12 +160,12 @@ const ContentCreation = () => {
         {/* Content That Converts Section */}
         <section className="py-24 px-6 md:px-12 bg-white text-black">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="order-2 lg:order-1 relative aspect-square bg-black p-12 flex items-center justify-center text-white text-center">
+            <div className="order-2 lg:order-1 relative aspect-square bg-black p-12 flex items-center justify-start text-white text-left">
               <div>
-                <h4 className="text-6xl md:text-8xl font-black mb-4">10x</h4>
-                <p className="text-xl uppercase tracking-widest text-white/50">Return on Ad Spend</p>
-                <div className="w-16 h-px bg-white/20 mx-auto my-8"></div>
-                <p className="text-sm font-medium leading-relaxed max-w-sm mx-auto">Average performance uplift when replacing generic stock assets with Kormyx custom-engineered creative.</p>
+                <h4 className="text-6xl md:text-8xl font-black mb-4 text-left">10x</h4>
+                <p className="text-xl uppercase tracking-widest text-white/50 text-left">Return on Ad Spend</p>
+                <div className="w-16 h-px bg-white/20 my-8"></div>
+                <p className="text-sm font-medium leading-relaxed max-w-sm text-left">Average performance uplift when replacing generic stock assets with Kormyx custom-engineered creative.</p>
               </div>
             </div>
             <div className="order-1 lg:order-2">
@@ -184,9 +184,9 @@ const ContentCreation = () => {
 
         {/* Inquiry Form */}
         <section id="inquiry" className="py-32 px-6 md:px-12 max-w-4xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Brief Our <span className="font-medium">Producers.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Ready to elevate your creative? Submit your project details below and a Kormyx producer will reach out within 24 hours.</p>
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Brief Our <span className="font-medium">Producers.</span></h2>
+            <p className="text-white/60 max-w-2xl text-left">Ready to elevate your creative? Submit your project details below and a Kormyx producer will reach out within 24 hours.</p>
           </div>
 
           <div className="bg-[#0A0A0A] p-8 md:p-12 border border-white/5 shadow-2xl">
@@ -251,7 +251,7 @@ const ContentCreation = () => {
                 Submit Brief
               </button>
               {formStatus && (
-                <p className="text-sm font-medium text-[#E8B84A] text-center mt-2">{formStatus}</p>
+                <p className="text-sm font-medium text-white text-left mt-2">{formStatus}</p>
               )}
             </form>
           </div>
@@ -259,8 +259,8 @@ const ContentCreation = () => {
 
         {/* FAQs Section */}
         <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
-           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Frequently Asked <span className="font-medium">Questions.</span></h2>
+           <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Frequently Asked <span className="font-medium">Questions.</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, index) => (

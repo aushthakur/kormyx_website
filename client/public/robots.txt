@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kormyx.com/sitemap.xml
+# AI Agents & LLM Index: https://kormyx.com/llms.txt

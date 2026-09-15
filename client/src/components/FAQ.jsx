@@ -33,9 +33,9 @@ const FAQ = () => {
 
   return (
     <section id="faq" className="bg-black py-24 border-t border-white/10">
-      <div className="max-w-4xl mx-auto px-6 md:px-12">
-        <div className="mb-16 text-center">
-          <h2 className="text-4xl md:text-5xl font-light text-white mb-6">Common <span className="text-white/50">Questions</span></h2>
+      <div className="max-w-4xl mx-auto px-6 md:px-12 text-left">
+        <div className="mb-16 text-left">
+          <h2 className="text-4xl md:text-5xl font-light text-white mb-6 text-left">Common <span className="text-white/50">Questions</span></h2>
         </div>
 
         <div className="flex flex-col gap-4">

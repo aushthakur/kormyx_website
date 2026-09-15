@@ -13,6 +13,9 @@ import ContentCreation from './pages/ContentCreation';
 import DigitalMarketing from './pages/DigitalMarketing';
 import PaidAdsSeo from './pages/PaidAdsSeo';
 import BlogPost from './pages/BlogPost';
+import LocationDirectory from './pages/LocationDirectory';
+import DelhiNCRHub from './pages/DelhiNCRHub';
+import LocationPage from './pages/LocationPage';
 import AnalyticsTracker from './components/AnalyticsTracker';
 import ScheduleModal from './components/ScheduleModal';
 import { useLocation, useNavigate } from 'react-router-dom';
@@ -56,6 +59,13 @@ function App() {
       <Route path="/services/content-creation" element={<ContentCreation />} />
       <Route path="/services/digital-marketing" element={<DigitalMarketing />} />
       <Route path="/services/paid-ads-seo" element={<PaidAdsSeo />} />
+
+      {/* Pan-India & Delhi NCR Programmatic SEO Location Routes */}
+      <Route path="/locations" element={<LocationDirectory />} />
+      <Route path="/locations/delhi-ncr" element={<DelhiNCRHub />} />
+      <Route path="/locations/:citySlug" element={<LocationPage />} />
+      <Route path="/locations/:citySlug/:serviceSlug" element={<LocationPage />} />
+
       {/* Catch-all route for all dynamically generated themed pages */}
       <Route path="/*" element={<DynamicPage />} />
     </Routes>

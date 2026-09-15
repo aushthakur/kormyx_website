@@ -32,49 +32,49 @@ const GrowBusiness = () => {
       description: 'End-to-end architecture, API integrations, and robust cloud deployments for your software as a service.',
       tags: 'Tech Startups · Enterprise Solutions · B2B Platforms',
       mockupImage: saasImg,
-      bgColor: '#352F2D'
+      bgColor: '#141414'
     },
     'Website Development': {
       title: 'High-converting websites',
       description: 'From landing pages to complex enterprise portals, we engineer websites that turn visitors into customers.',
       tags: 'E-commerce · Corporate Sites · Portfolios',
       mockupImage: '/website_mockup.png', // From public folder
-      bgColor: '#2C352D'
+      bgColor: '#141414'
     },
     'App Development': {
       title: 'Native & cross-platform',
       description: 'Stunning iOS and Android applications designed for seamless user experiences and high retention.',
       tags: 'Mobile Apps · Fintech · Consumer Products',
       mockupImage: '/mobile_app_mockup.png', // From public folder
-      bgColor: '#2D3135'
+      bgColor: '#141414'
     },
     'Digital Marketing': {
       title: 'Dominate the market',
       description: 'Comprehensive digital strategies combining organic growth, community building, and viral loops.',
       tags: 'Growth Hacking · Viral Campaigns · Social Media',
       mockupImage: digitalMarketingImg,
-      bgColor: '#352D35'
+      bgColor: '#141414'
     },
     'Brand Positioning': {
       title: 'Define your authority',
       description: 'Visual identity, brand messaging, and strategic positioning to make your brand impossible to ignore.',
       tags: 'Rebranding · Visual Identity · Messaging',
       mockupImage: 'https://images.unsplash.com/photo-1542744094-3a31f272c490?q=80&w=2070&auto=format&fit=crop',
-      bgColor: '#352D2D'
+      bgColor: '#141414'
     },
     'Paid Ads & SEO': {
       title: 'Aggressive acquisition',
       description: 'Hyper-targeted ad campaigns and technical SEO to drive massive, high-intent traffic to your funnels.',
       tags: 'Google Ads · Meta Ads · Technical SEO',
       mockupImage: '/saas_dashboard_mockup.png',
-      bgColor: '#35322D'
+      bgColor: '#141414'
     },
     'Content Creation': {
       title: 'Shoots & Video Editing',
       description: 'High-end video production, cinematic shoots, and influencer marketing campaigns that capture attention.',
       tags: 'Video Production · Photography · Influencers',
       mockupImage: shootContentImg,
-      bgColor: '#2D3535'
+      bgColor: '#141414'
     }
   };
 
@@ -103,11 +103,11 @@ const GrowBusiness = () => {
         style={{ backgroundColor: content.bgColor }}
       >
         {/* Top Text */}
-        <div className={`z-20 relative w-full p-10 md:p-14 md:w-2/3`}>
-          <h3 className={`text-white font-serif mb-4 text-3xl md:text-5xl`}>
+        <div className={`z-20 relative w-full p-10 md:p-14 md:w-2/3 text-left`}>
+          <h3 className={`text-white font-serif mb-4 text-3xl md:text-5xl text-left`}>
             {content.title}
           </h3>
-          <p className={`text-white/80 leading-relaxed text-base md:text-lg`}>
+          <p className={`text-white/80 leading-relaxed text-base md:text-lg text-left`}>
             {content.description}
           </p>
         </div>
@@ -146,9 +146,9 @@ const GrowBusiness = () => {
           }
         `}
       </style>
-      <div className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-medium tracking-tight mb-4">Grow your business</h2>
-        <p className="text-gray-600">You deserve an agency that can do it all.</p>
+      <div className="max-w-7xl mx-auto px-6 md:px-12 text-left mb-12">
+        <h2 className="text-4xl md:text-5xl font-medium tracking-tight mb-4 text-left">Grow your business</h2>
+        <p className="text-gray-600 text-left">You deserve an agency that can do it all.</p>
       </div>
 
       {/* Scrolling Tabs */}

@@ -5,8 +5,8 @@
   
   --color-cinematic-bg: #0D0D0D;
   --color-cinematic-secondary: #151515;
-  --color-cinematic-accent: #C79A2B;
-  --color-cinematic-highlight: #E8B84A;
+  --color-cinematic-accent: #FFFFFF;
+  --color-cinematic-highlight: #FFFFFF;
   --color-cinematic-text: #F8F8F8;
   --color-cinematic-muted: #BDBDBD;
 }
@@ -69,7 +69,7 @@ body {
 }
 
 .btn-gold {
-  @apply bg-cinematic-accent text-cinematic-bg px-10 py-5 rounded-full font-medium tracking-wide transition-all duration-500 hover:bg-cinematic-highlight hover:scale-105 shadow-xl shadow-cinematic-accent/20;
+  @apply bg-white text-black px-10 py-5 rounded-full font-medium tracking-wide transition-all duration-500 hover:bg-white/90 hover:scale-105 shadow-xl shadow-white/10;
 }
 
 /* Animations */

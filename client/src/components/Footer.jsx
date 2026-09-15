@@ -58,7 +58,7 @@ const Footer = () => {
                   Subscribe
                 </button>
               </div>
-              {status && <p className="text-xs text-[#E8B84A] mt-1">{status}</p>}
+              {status && <p className="text-xs text-white mt-1">{status}</p>}
             </form>
           </div>
         </div>
@@ -148,8 +148,101 @@ const Footer = () => {
         </div>
       </div>
 
+      {/* Pan-India & Delhi NCR Regional SEO Hubs Grid */}
+      <div className="max-w-screen-2xl mx-auto border-t border-white/10 pt-12 mt-12 text-left">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 text-left">
+          <div className="text-left">
+            <span className="text-xs font-bold text-white uppercase tracking-widest block mb-1">Pan-India SEO & Engineering Footprint</span>
+            <h3 className="text-lg font-light text-white">Dedicated Tech & Growth Hubs Across India</h3>
+          </div>
+          <div className="flex items-center gap-4">
+            <Link to="/locations/delhi-ncr" className="text-xs font-bold text-white hover:underline uppercase tracking-wider">
+              Delhi NCR Super Hub →
+            </Link>
+            <Link to="/locations" className="text-xs font-bold text-white hover:text-white/70 uppercase tracking-wider">
+              All 30+ Locations Directory →
+            </Link>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 text-xs text-white/50 text-left">
+          <div className="text-left">
+            <h5 className="font-semibold text-white/80 uppercase tracking-wider mb-2.5 text-[11px]">Delhi NCR Hubs</h5>
+            <div className="flex flex-col gap-1.5 text-left">
+              <Link to="/locations/delhi" className="hover:text-white transition-colors">Delhi Central (CP)</Link>
+              <Link to="/locations/gurgaon" className="hover:text-white transition-colors">Gurgaon Cyber City</Link>
+              <Link to="/locations/noida" className="hover:text-white transition-colors">Noida Sector 62</Link>
+              <Link to="/locations/south-delhi" className="hover:text-white transition-colors">South Delhi (Saket)</Link>
+              <Link to="/locations/greater-noida" className="hover:text-white transition-colors">Greater Noida Techzone</Link>
+              <Link to="/locations/faridabad" className="hover:text-white transition-colors">Faridabad Industrial</Link>
+              <Link to="/locations/ghaziabad" className="hover:text-white transition-colors">Ghaziabad Gateway</Link>
+              <Link to="/locations/manesar" className="hover:text-white transition-colors">IMT Manesar</Link>
+            </div>
+          </div>
+
+          <div className="text-left">
+            <h5 className="font-semibold text-white/80 uppercase tracking-wider mb-2.5 text-[11px]">Delhi NCR Micro-Zones</h5>
+            <div className="flex flex-col gap-1.5 text-left">
+              <Link to="/locations/dlf-cyber-city" className="hover:text-white transition-colors">DLF Cyber City</Link>
+              <Link to="/locations/okhla" className="hover:text-white transition-colors">Okhla Industrial Phase</Link>
+              <Link to="/locations/west-delhi" className="hover:text-white transition-colors">West Delhi (Janakpuri)</Link>
+              <Link to="/locations/north-delhi" className="hover:text-white transition-colors">North Delhi (NSP)</Link>
+              <Link to="/locations/east-delhi" className="hover:text-white transition-colors">East Delhi (Laxmi Nagar)</Link>
+              <Link to="/locations/dwarka" className="hover:text-white transition-colors">Dwarka Aerocity</Link>
+            </div>
+          </div>
+
+          <div className="text-left">
+            <h5 className="font-semibold text-white/80 uppercase tracking-wider mb-2.5 text-[11px]">Tier-1 Metros</h5>
+            <div className="flex flex-col gap-1.5 text-left">
+              <Link to="/locations/bangalore" className="hover:text-white transition-colors">Bangalore / Koramangala</Link>
+              <Link to="/locations/mumbai" className="hover:text-white transition-colors">Mumbai / BKC</Link>
+              <Link to="/locations/hyderabad" className="hover:text-white transition-colors">Hyderabad / HITEC City</Link>
+              <Link to="/locations/pune" className="hover:text-white transition-colors">Pune / Hinjawadi</Link>
+              <Link to="/locations/chennai" className="hover:text-white transition-colors">Chennai / OMR</Link>
+              <Link to="/locations/kolkata" className="hover:text-white transition-colors">Kolkata Sector V</Link>
+              <Link to="/locations/ahmedabad" className="hover:text-white transition-colors">Ahmedabad & GIFT City</Link>
+            </div>
+          </div>
+
+          <div className="text-left">
+            <h5 className="font-semibold text-white/80 uppercase tracking-wider mb-2.5 text-[11px]">State Tech Capitals</h5>
+            <div className="flex flex-col gap-1.5 text-left">
+              <Link to="/locations/jaipur" className="hover:text-white transition-colors">Jaipur (Rajasthan)</Link>
+              <Link to="/locations/chandigarh" className="hover:text-white transition-colors">Chandigarh Tricity</Link>
+              <Link to="/locations/lucknow" className="hover:text-white transition-colors">Lucknow (UP)</Link>
+              <Link to="/locations/kochi" className="hover:text-white transition-colors">Kochi Infopark (Kerala)</Link>
+              <Link to="/locations/indore" className="hover:text-white transition-colors">Indore Super Corridor</Link>
+              <Link to="/locations/coimbatore" className="hover:text-white transition-colors">Coimbatore Tidel Park</Link>
+            </div>
+          </div>
+
+          <div className="text-left">
+            <h5 className="font-semibold text-white/80 uppercase tracking-wider mb-2.5 text-[11px]">Regional Economic Hubs</h5>
+            <div className="flex flex-col gap-1.5 text-left">
+              <Link to="/locations/surat" className="hover:text-white transition-colors">Surat Diamond Bourse</Link>
+              <Link to="/locations/bhubaneswar" className="hover:text-white transition-colors">Bhubaneswar Infocity</Link>
+              <Link to="/locations/visakhapatnam" className="hover:text-white transition-colors">Visakhapatnam Tech Park</Link>
+              <Link to="/locations/dehradun" className="hover:text-white transition-colors">Dehradun IT Park</Link>
+            </div>
+          </div>
+
+          <div className="text-left">
+            <h5 className="font-semibold text-white/80 uppercase tracking-wider mb-2.5 text-[11px]">High-Intent Searches</h5>
+            <div className="flex flex-col gap-1.5 text-left">
+              <Link to="/locations/gurgaon/website-development" className="hover:text-white transition-colors">Web Dev in Gurgaon</Link>
+              <Link to="/locations/noida/app-development" className="hover:text-white transition-colors">App Dev in Noida</Link>
+              <Link to="/locations/delhi/saas-development" className="hover:text-white transition-colors">SaaS Dev in Delhi</Link>
+              <Link to="/locations/gurgaon/paid-ads-seo" className="hover:text-white transition-colors">SEO Agency Gurgaon</Link>
+              <Link to="/locations/bangalore/saas-development" className="hover:text-white transition-colors">SaaS in Bangalore</Link>
+              <Link to="/locations/mumbai/brand-positioning" className="hover:text-white transition-colors">Branding in Mumbai</Link>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Bottom Bar */}
-      <div className="max-w-screen-2xl mx-auto border-t border-white/20 pt-8 mt-12 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div className="max-w-screen-2xl mx-auto border-t border-white/20 pt-8 mt-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-6 text-left">
         
         {/* Localization Toggles */}
         <div className="flex items-center gap-6">
@@ -163,7 +256,7 @@ const Footer = () => {
         </div>
 
         {/* Legal Links */}
-        <div className="flex flex-wrap justify-center items-center gap-4 md:gap-8">
+        <div className="flex flex-wrap items-center gap-4 md:gap-8 text-left">
            <a href="#" className="text-xs text-white/60 hover:text-white transition-colors">Terms</a>
            <a href="#" className="text-xs text-white/60 hover:text-white transition-colors">Privacy</a>
            <a href="#" className="text-xs text-white/60 hover:text-white transition-colors">Security Measures</a>

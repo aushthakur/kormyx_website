@@ -71,20 +71,20 @@ const DigitalMarketing = () => {
       <main className="pb-24">
         
         {/* Hero Section */}
-        <section className="relative w-full min-h-screen flex flex-col justify-center items-center text-center px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-[#0A0A0A]">
+        <section className="relative w-full min-h-screen flex flex-col justify-center items-start text-left px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-[#0A0A0A]">
           {/* Subtle Grid Background */}
           <div className="absolute inset-0 w-full h-full opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px)', backgroundSize: '50px 50px' }}></div>
           
-          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0">
-            <h1 className="text-5xl md:text-8xl font-light tracking-tighter mb-8 leading-[1]">
+          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0 text-left">
+            <h1 className="text-5xl md:text-8xl font-light tracking-tighter mb-8 leading-[1] text-left">
               Architecting <br className="hidden md:block"/> <span className="font-medium">Exponential Growth.</span>
             </h1>
-            <p className="text-lg md:text-2xl text-white/60 max-w-3xl mx-auto font-light leading-relaxed mb-12">
+            <p className="text-lg md:text-2xl text-white/60 max-w-3xl font-light leading-relaxed mb-12 text-left">
               Kormyx doesn't just run ads. We build sophisticated, omnichannel growth engines that acquire customers at scale and compound your digital revenue.
             </p>
             <button 
               onClick={() => document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' })}
-              className="bg-white text-black px-10 py-5 text-sm font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors flex items-center justify-center mx-auto gap-3"
+              className="bg-white text-black px-10 py-5 text-sm font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors flex items-center gap-3"
             >
               Scale Your Revenue <TrendingUp size={18} />
             </button>
@@ -200,9 +200,9 @@ const DigitalMarketing = () => {
 
         {/* Inquiry Form */}
         <section id="inquiry" className="py-32 px-6 md:px-12 max-w-4xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Start <span className="font-medium">Scaling.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Fill out the form below. A Kormyx growth strategist will audit your current digital marketing efforts and propose an exponential growth roadmap.</p>
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Start <span className="font-medium">Scaling.</span></h2>
+            <p className="text-white/60 max-w-2xl text-left">Fill out the form below. A Kormyx growth strategist will audit your current digital marketing efforts and propose an exponential growth roadmap.</p>
           </div>
 
           <div className="bg-[#111] p-8 md:p-12 border border-white/10 shadow-2xl">
@@ -270,7 +270,7 @@ const DigitalMarketing = () => {
                 Request Growth Audit
               </button>
               {formStatus && (
-                <p className="text-sm font-medium text-[#E8B84A] text-center mt-2">{formStatus}</p>
+                <p className="text-sm font-medium text-white text-left mt-2">{formStatus}</p>
               )}
             </form>
           </div>
@@ -278,8 +278,8 @@ const DigitalMarketing = () => {
 
         {/* FAQs Section */}
         <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
-           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Frequently Asked <span className="font-medium">Questions.</span></h2>
+           <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Frequently Asked <span className="font-medium">Questions.</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, index) => (

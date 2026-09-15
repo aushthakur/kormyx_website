@@ -148,7 +148,7 @@ const SaasDevelopment = () => {
       <main className="pb-24">
         
         {/* Hero Section */}
-        <section className="relative w-full min-h-screen flex flex-col justify-center items-center text-center px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
+        <section className="relative w-full min-h-screen flex flex-col justify-center items-start text-left px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
           {/* Background Video */}
           <div className="absolute inset-0 w-full h-full">
             <video 
@@ -163,11 +163,11 @@ const SaasDevelopment = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
           </div>
           
-          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0">
-            <h1 className="text-4xl md:text-7xl font-light tracking-tight mb-8">
+          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0 text-left">
+            <h1 className="text-4xl md:text-7xl font-light tracking-tight mb-8 text-left">
               Architecting the Next Generation of <span className="font-medium">SaaS Platforms</span>
             </h1>
-            <p className="text-lg md:text-2xl text-white/60 max-w-4xl mx-auto font-light leading-relaxed mb-12">
+            <p className="text-lg md:text-2xl text-white/60 max-w-4xl font-light leading-relaxed mb-12 text-left">
               We don't just write code. We engineer scalable, multi-tenant cloud architectures designed to acquire users, generate recurring revenue, and dominate verticals.
             </p>
             <button 
@@ -177,9 +177,9 @@ const SaasDevelopment = () => {
               Estimate Your Project
             </button>
 
-            <div className="mt-2 flex flex-col items-center justify-center w-full max-w-2xl mx-auto">
-              <p className="text-xs uppercase tracking-widest text-white/40 mb-4">Or get started instantly</p>
-              <form onSubmit={handleQuickSubmit} className="w-full flex flex-col gap-3">
+            <div className="mt-2 flex flex-col items-start justify-start w-full max-w-2xl text-left">
+              <p className="text-xs uppercase tracking-widest text-white/40 mb-4 text-left">Fast-Track Your SaaS Architecture</p>
+              <form onSubmit={handleQuickSubmit} className="w-full flex flex-col gap-3 text-left">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <input 
                     type="text" 
@@ -226,10 +226,10 @@ const SaasDevelopment = () => {
         </section>
 
         {/* Top SaaS Logos / What is SaaS */}
-        <section className="border-y border-gray-200 bg-white py-16 mb-24 md:mb-32 overflow-hidden relative">
-           <div className="max-w-7xl mx-auto px-6 md:px-12 text-center mb-12 relative z-10">
-              <h3 className="text-xl md:text-2xl font-medium text-black mb-4">The Power of Software as a Service.</h3>
-              <p className="text-gray-600 max-w-2xl mx-auto text-sm md:text-base">
+        <section className="border-y border-white/10 bg-black text-white py-16 mb-24 md:mb-32 overflow-hidden relative text-left">
+           <div className="max-w-7xl mx-auto px-6 md:px-12 text-left mb-12 relative z-10">
+              <h3 className="text-xl md:text-2xl font-medium text-white mb-4 text-left">The Power of Software as a Service.</h3>
+              <p className="text-white/60 max-w-2xl text-sm md:text-base text-left">
                 Industry leaders like these have proven that cloud-based subscriptions are the future. While these are independent platforms we admire, our team builds custom systems capable of reaching that same global scale.
               </p>
            </div>
@@ -270,10 +270,10 @@ const SaasDevelopment = () => {
         </section>
 
         {/* The Kormyx Process Standards */}
-        <section className="max-w-7xl mx-auto px-6 md:px-12 mb-24 md:mb-32">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Our Engineering <span className="font-medium">Standards</span></h2>
-            <p className="text-lg text-white/50 max-w-2xl mx-auto">A rigorous, step-by-step methodology ensuring security, scalability, and speed.</p>
+        <section className="max-w-7xl mx-auto px-6 md:px-12 mb-24 md:mb-32 text-left">
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Our Engineering <span className="font-medium">Standards</span></h2>
+            <p className="text-lg text-white/50 max-w-2xl text-left">A rigorous, step-by-step methodology ensuring security, scalability, and speed.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
@@ -365,7 +365,7 @@ const SaasDevelopment = () => {
 
               </div>
 
-              <div className="mt-12 p-6 bg-black border border-white/10 text-center">
+              <div className="mt-12 p-6 bg-black border border-white/10 text-left">
                  <p className="text-xs uppercase tracking-widest text-white/50 mb-2">Estimated Investment</p>
                  <div className="text-xl sm:text-2xl md:text-4xl font-light whitespace-nowrap">
                    {formatCurrency(estimatedCost.min)} - {formatCurrency(estimatedCost.max)}
@@ -440,7 +440,7 @@ const SaasDevelopment = () => {
                 >
                   Submit Inquiry
                 </button>
-                {formStatus && <div className="text-center text-sm font-medium mt-2 text-[#E8B84A]">{formStatus}</div>}
+                {formStatus && <div className="text-left text-sm font-medium mt-2 text-white">{formStatus}</div>}
               </form>
             </div>
 
@@ -448,9 +448,9 @@ const SaasDevelopment = () => {
         </section>
 
         {/* FAQs */}
-        <section className="max-w-4xl mx-auto px-6 md:px-12 mb-24 md:mb-32">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-5xl font-light mb-4">Frequently Asked Questions</h2>
+        <section className="max-w-4xl mx-auto px-6 md:px-12 mb-24 md:mb-32 text-left">
+          <div className="text-left mb-12">
+            <h2 className="text-3xl md:text-5xl font-light mb-4 text-left">Frequently Asked Questions</h2>
           </div>
           <div className="flex flex-col gap-4">
             {faqs.map((faq, idx) => (

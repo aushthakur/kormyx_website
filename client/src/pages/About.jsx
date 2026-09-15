@@ -64,14 +64,14 @@ const About = () => {
       <main className="pt-32 pb-24">
         
         {/* Hero Section */}
-        <section className="max-w-screen-xl mx-auto px-6 md:px-12 mb-20 md:mb-32 text-center animate-fade-up">
+        <section className="max-w-screen-xl mx-auto px-6 md:px-12 mb-20 md:mb-32 text-left animate-fade-up">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-md mb-8">
             <span className="text-xs font-semibold tracking-widest text-gray-300 uppercase">Our Story</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-7xl font-light tracking-tight mb-8">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-light tracking-tight mb-8 text-left">
             Redefining <span className="text-white font-medium">Digital Excellence</span>
           </h1>
-          <p className="text-lg sm:text-xl md:text-2xl text-white/60 max-w-3xl mx-auto font-light leading-relaxed px-4">
+          <p className="text-lg sm:text-xl md:text-2xl text-white/60 max-w-3xl font-light leading-relaxed text-left">
             We are an elite collective of engineers, designers, and growth hackers dedicated to building scalable solutions and dominating market verticals.
           </p>
         </section>
@@ -80,14 +80,14 @@ const About = () => {
         <section className="max-w-screen-xl mx-auto px-6 md:px-12 mb-24 md:mb-32">
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-24 items-center">
             <div className="w-full lg:w-1/2 animate-fade-up" style={{ animationDelay: '0.2s' }}>
-              <h2 className="text-3xl md:text-5xl font-medium mb-6 leading-tight">Built for scale.<br/>Designed to convert.</h2>
-              <p className="text-white/60 text-base md:text-lg leading-relaxed mb-6">
+              <h2 className="text-3xl md:text-5xl font-medium mb-6 leading-tight text-left">Built for scale.<br/>Designed to convert.</h2>
+              <p className="text-white/60 text-base md:text-lg leading-relaxed mb-6 text-left">
                 Founded with a singular vision, Kormyx bridges the gap between stunning aesthetic design and ruthless backend performance. We recognized that most digital agencies excel at one but completely fail at the other.
               </p>
-              <p className="text-white/60 text-base md:text-lg leading-relaxed mb-6">
+              <p className="text-white/60 text-base md:text-lg leading-relaxed mb-6 text-left">
                 Whether we are engineering a complex SaaS architecture from the ground up, redesigning an enterprise e-commerce platform, or launching a high-converting paid media campaign, our approach is identical: aggressive growth fueled by pristine, uncompromising execution.
               </p>
-              <p className="text-white/60 text-base md:text-lg leading-relaxed mb-10">
+              <p className="text-white/60 text-base md:text-lg leading-relaxed mb-10 text-left">
                 We act as a technical co-founder and a hyper-growth marketing team rolled into one. We don't just build websites; we build digital empires.
               </p>
               
@@ -119,9 +119,9 @@ const About = () => {
 
         {/* Methodology Section */}
         <section className="max-w-screen-xl mx-auto px-6 md:px-12 mb-24 md:mb-32">
-          <div className="text-center mb-16 animate-fade-up">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Our <span className="font-medium">Methodology</span></h2>
-            <p className="text-base md:text-lg text-white/50 max-w-2xl mx-auto">A systematic, proven approach to building and scaling high-performance digital assets.</p>
+          <div className="text-left mb-16 animate-fade-up">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Our <span className="font-medium">Methodology</span></h2>
+            <p className="text-base md:text-lg text-white/50 max-w-2xl text-left">A systematic, proven approach to building and scaling high-performance digital assets.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -147,9 +147,9 @@ const About = () => {
 
         {/* Core Values Grid */}
         <section className="max-w-screen-xl mx-auto px-6 md:px-12 mb-24 md:mb-32">
-          <div className="text-center mb-16 animate-fade-up">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Our Core <span className="font-medium">Values</span></h2>
-            <p className="text-base md:text-lg text-white/50 max-w-2xl mx-auto">The principles that dictate our engineering, design, and growth strategies.</p>
+          <div className="text-left mb-16 animate-fade-up">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Our Core <span className="font-medium">Values</span></h2>
+            <p className="text-base md:text-lg text-white/50 max-w-2xl text-left">The principles that dictate our engineering, design, and growth strategies.</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
@@ -176,17 +176,17 @@ const About = () => {
 
         {/* Culture / Team snippet */}
         <section className="max-w-screen-xl mx-auto px-6 md:px-12 mb-20 md:mb-24">
-           <div className="bg-[#0A0A0A] border border-white/10 p-8 md:p-24 text-center relative overflow-hidden animate-fade-up">
+           <div className="bg-[#0A0A0A] border border-white/10 p-8 md:p-24 text-left relative overflow-hidden animate-fade-up">
               <div className="absolute top-[-50%] right-[-10%] w-[50%] h-[150%] bg-white/5 rounded-full blur-[120px] pointer-events-none"></div>
               
-              <Users className="mx-auto text-white/30 mb-6 md:mb-8" size={48} />
-              <h2 className="text-3xl md:text-5xl font-light mb-6 md:mb-8 relative z-10">
+              <Users className="text-white/30 mb-6 md:mb-8" size={48} />
+              <h2 className="text-3xl md:text-5xl font-light mb-6 md:mb-8 relative z-10 text-left">
                 Join the <span className="font-medium">Collective</span>
               </h2>
-              <p className="text-base md:text-lg text-white/60 max-w-2xl mx-auto mb-8 md:mb-10 relative z-10">
+              <p className="text-base md:text-lg text-white/60 max-w-2xl mb-8 md:mb-10 relative z-10 text-left">
                 We are always looking for top-tier talent. If you are obsessed with pushing the boundaries of digital experiences and scaling businesses, we want to talk.
               </p>
-              <a href="/company/careers" className="inline-block bg-white text-black px-6 md:px-8 py-4 text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors relative z-10 w-full md:w-auto">
+              <a href="/company/careers" className="inline-block bg-white text-black px-6 md:px-8 py-4 text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors relative z-10 w-full md:w-auto text-left">
                 View Open Positions
               </a>
            </div>

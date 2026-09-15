@@ -74,15 +74,15 @@ const BrandPositioning = () => {
       <main className="pb-24">
         
         {/* Hero Section */}
-        <section className="relative w-full min-h-[90vh] flex flex-col justify-center items-center text-center px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-[#050505] text-white">
+        <section className="relative w-full min-h-[90vh] flex flex-col justify-center items-start text-left px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden bg-[#050505] text-white">
           <div className="absolute inset-0 w-full h-full opacity-10 pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at center, #ffffff 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
           
-          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0">
-            <p className="text-xs uppercase tracking-widest text-white/50 mb-6 font-bold">Kormyx Brand Strategy</p>
-            <h1 className="text-5xl md:text-8xl font-black tracking-tighter mb-8 leading-[0.9]">
+          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0 text-left">
+            <p className="text-xs uppercase tracking-widest text-white/50 mb-6 font-bold text-left">Kormyx Brand Strategy</p>
+            <h1 className="text-5xl md:text-8xl font-black tracking-tighter mb-8 leading-[0.9] text-left">
               BE <br/> UNDENIABLE.
             </h1>
-            <p className="text-lg md:text-2xl text-white/70 max-w-3xl mx-auto font-medium leading-relaxed mb-12">
+            <p className="text-lg md:text-2xl text-white/70 max-w-3xl font-medium leading-relaxed mb-12 text-left">
               In a sea of noise, clarity wins. Kormyx architects brand positioning that commands attention, builds unbreakable trust, and obliterates the competition.
             </p>
             <button 
@@ -147,37 +147,29 @@ const BrandPositioning = () => {
 
         {/* Discovery Process Timeline */}
         <section className="py-24 px-6 md:px-12 bg-white text-black">
-          <div className="max-w-4xl mx-auto text-center mb-20">
-             <h2 className="text-3xl md:text-5xl font-black mb-6">The Kormyx Framework.</h2>
-             <p className="text-black/60 text-lg">Our systematic approach to engineering industry-leading brands.</p>
+          <div className="max-w-4xl text-left mb-20">
+             <h2 className="text-3xl md:text-5xl font-black mb-6 text-left">The Kormyx Framework.</h2>
+             <p className="text-black/60 text-lg text-left">Our systematic approach to engineering industry-leading brands.</p>
           </div>
           
-          <div className="max-w-5xl mx-auto relative">
-            <div className="absolute left-1/2 top-0 bottom-0 w-px bg-black/10 hidden md:block"></div>
-            
+          <div className="max-w-5xl relative">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 relative z-10">
-               <div className="text-right md:pr-12 md:pb-24">
-                 <h3 className="text-3xl font-black mb-4">01. Discovery</h3>
-                 <p className="text-black/70 leading-relaxed">We dive deep into your company's DNA, interviewing stakeholders and analyzing your current market position and SEO standing.</p>
+               <div className="text-left md:pr-12 md:pb-12">
+                 <h3 className="text-3xl font-black mb-4 text-left">01. Discovery</h3>
+                 <p className="text-black/70 leading-relaxed text-left">We dive deep into your company's DNA, interviewing stakeholders and analyzing your current market position and SEO standing.</p>
                </div>
-               <div className="hidden md:block"></div>
-
-               <div className="hidden md:block"></div>
-               <div className="text-left md:pl-12 md:pb-24">
-                 <h3 className="text-3xl font-black mb-4">02. Strategy</h3>
-                 <p className="text-black/70 leading-relaxed">Formulating the brand archetype, core messaging pillars, and the unique value proposition that separates you from the noise.</p>
+               <div className="text-left md:pl-12 md:pb-12">
+                 <h3 className="text-3xl font-black mb-4 text-left">02. Strategy</h3>
+                 <p className="text-black/70 leading-relaxed text-left">Formulating the brand archetype, core messaging pillars, and the unique value proposition that separates you from the noise.</p>
                </div>
 
-               <div className="text-right md:pr-12 md:pb-24">
-                 <h3 className="text-3xl font-black mb-4">03. Design</h3>
-                 <p className="text-black/70 leading-relaxed">Translating strategy into visual language. Logos, typography, color palettes, and comprehensive digital style guides.</p>
+               <div className="text-left md:pr-12 md:pb-12">
+                 <h3 className="text-3xl font-black mb-4 text-left">03. Design</h3>
+                 <p className="text-black/70 leading-relaxed text-left">Translating strategy into visual language. Logos, typography, color palettes, and comprehensive digital style guides.</p>
                </div>
-               <div className="hidden md:block"></div>
-
-               <div className="hidden md:block"></div>
                <div className="text-left md:pl-12">
-                 <h3 className="text-3xl font-black mb-4">04. Execution</h3>
-                 <p className="text-black/70 leading-relaxed">Rolling out the new brand across your website, social channels, and marketing materials with strict adherence to the new Kormyx guidelines.</p>
+                 <h3 className="text-3xl font-black mb-4 text-left">04. Execution</h3>
+                 <p className="text-black/70 leading-relaxed text-left">Rolling out the new brand across your website, social channels, and marketing materials with strict adherence to the new Kormyx guidelines.</p>
                </div>
             </div>
           </div>
@@ -185,10 +177,10 @@ const BrandPositioning = () => {
 
         {/* Inquiry Form */}
         <section id="audit" className="py-32 px-6 md:px-12 max-w-4xl mx-auto">
-          <div className="text-center mb-16">
-            <Target className="w-12 h-12 mx-auto mb-6 opacity-80" />
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Initiate <span className="font-medium">Brand Audit.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Provide us with your current details. The Kormyx strategy team will review your digital footprint and reach out to discuss a repositioning roadmap.</p>
+          <div className="text-left mb-16">
+            <Target className="w-12 h-12 mb-6 opacity-80" />
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Initiate <span className="font-medium">Brand Audit.</span></h2>
+            <p className="text-white/60 max-w-2xl text-left">Provide us with your current details. The Kormyx strategy team will review your digital footprint and reach out to discuss a repositioning roadmap.</p>
           </div>
 
           <div className="bg-[#111] p-8 md:p-12 border border-white/10">
@@ -253,7 +245,7 @@ const BrandPositioning = () => {
                 Submit For Review
               </button>
               {formStatus && (
-                <p className="text-sm font-medium text-white text-center mt-2">{formStatus}</p>
+                <p className="text-sm font-medium text-white text-left mt-2">{formStatus}</p>
               )}
             </form>
           </div>
@@ -261,8 +253,8 @@ const BrandPositioning = () => {
 
         {/* FAQs Section */}
         <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
-           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Frequently Asked <span className="font-medium">Questions.</span></h2>
+           <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Frequently Asked <span className="font-medium">Questions.</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, index) => (

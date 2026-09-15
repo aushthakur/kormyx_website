@@ -73,7 +73,7 @@ const Hero = () => {
   };
 
   return (
-    <section ref={containerRef} className="relative w-full h-screen overflow-hidden flex flex-col justify-start pt-20 lg:pt-32 items-center bg-[#0D0D0D]">
+    <section ref={containerRef} className="relative w-full h-screen overflow-hidden flex flex-col justify-start pt-20 lg:pt-32 items-start bg-[#0D0D0D]">
       
       {/* Background Video Sequential Player */}
       <div className="absolute inset-0 z-0">
@@ -91,24 +91,24 @@ const Hero = () => {
       </div>
 
       {/* Main Content */}
-      <div className="relative z-10 text-center px-6 max-w-5xl mt-24 md:mt-0">
-        <h1 className="text-5xl sm:text-6xl md:text-8xl font-light tracking-tight text-white mb-8 animate-fade-up">
+      <div className="relative z-10 text-left px-6 md:px-12 max-w-7xl w-full mx-auto mt-20 md:mt-4">
+        <h1 className="text-5xl sm:text-6xl md:text-8xl font-light tracking-tight text-white mb-8 animate-fade-up text-left">
           A website<br/>makes it real
         </h1>
-        <div className="flex flex-col md:flex-row gap-4 justify-center animate-fade-up px-2" style={{ animationDelay: '0.2s', opacity: 0 }}>
+        <div className="flex flex-col md:flex-row gap-4 justify-start animate-fade-up" style={{ animationDelay: '0.2s', opacity: 0 }}>
           
           {/* Mobile: Row 1 (Two buttons) */}
-          <div className="flex md:hidden flex-row w-full gap-3 justify-center">
-            <a href="#work" className="flex-1 flex items-center justify-center gap-1 sm:gap-2 bg-transparent border border-white text-white px-4 sm:px-6 py-4 rounded-none text-[10px] sm:text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition-colors pointer-events-auto text-center whitespace-nowrap">
+          <div className="flex md:hidden flex-row w-full gap-3 justify-start">
+            <a href="#work" className="flex-1 flex items-center justify-center gap-1 sm:gap-2 bg-transparent border border-white text-white px-4 sm:px-6 py-4 rounded-none text-[10px] sm:text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition-colors pointer-events-auto text-left whitespace-nowrap">
               Current Projects <ArrowUpRight size={14} />
             </a>
-            <a href={PortfolioPDF} download="Portfolio_Kormyx.pdf" className="flex-1 flex items-center justify-center gap-1 sm:gap-2 bg-transparent border border-white text-white px-4 sm:px-6 py-4 rounded-none text-[10px] sm:text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition-colors pointer-events-auto text-center whitespace-nowrap">
+            <a href={PortfolioPDF} download="Portfolio_Kormyx.pdf" className="flex-1 flex items-center justify-center gap-1 sm:gap-2 bg-transparent border border-white text-white px-4 sm:px-6 py-4 rounded-none text-[10px] sm:text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition-colors pointer-events-auto text-left whitespace-nowrap">
               <Download size={14} /> Portfolio
             </a>
           </div>
           
           {/* Mobile: Row 2 (One button) */}
-          <div className="flex md:hidden w-full justify-center mt-3">
+          <div className="flex md:hidden w-full justify-start mt-3">
             <button
               onClick={() => setIsModalOpen(true)}
               className="w-full bg-white border border-white text-black px-6 sm:px-8 py-4 rounded-none text-[10px] sm:text-xs font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors pointer-events-auto"
@@ -118,7 +118,7 @@ const Hero = () => {
           </div>
 
           {/* Desktop: Original Button */}
-          <a href="#work" className="hidden md:flex items-center gap-2 bg-transparent border border-white text-white px-10 py-4 rounded-sm text-sm font-bold uppercase tracking-widest hover:bg-white/10 transition-colors pointer-events-auto">
+          <a href="#work" className="hidden md:flex items-center gap-2 bg-transparent border border-white text-white px-10 py-4 rounded-sm text-sm font-bold uppercase tracking-widest hover:bg-white/10 transition-colors pointer-events-auto w-max">
             See Current Projects <ArrowRight size={18} />
           </a>
         </div>
@@ -166,9 +166,9 @@ const Hero = () => {
              >
                 {/* Mock Browser Header */}
                 <div className="h-6 w-full bg-white/5 border-b border-white/5 flex items-center px-4 gap-1">
-                   <div className="w-2 h-2 rounded-full bg-red-500"></div>
-                   <div className="w-2 h-2 rounded-full bg-yellow-500"></div>
-                   <div className="w-2 h-2 rounded-full bg-green-500"></div>
+                   <div className="w-2 h-2 rounded-full bg-white/20"></div>
+                   <div className="w-2 h-2 rounded-full bg-white/40"></div>
+                   <div className="w-2 h-2 rounded-full bg-white/60"></div>
                 </div>
                 
                 <div className={`relative ${heightClass} overflow-hidden transition-all duration-400`}>

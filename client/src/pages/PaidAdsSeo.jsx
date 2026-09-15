@@ -99,9 +99,9 @@ const PaidAdsSeo = () => {
         </section>
 
         {/* Algorithm Domination */}
-        <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto text-center mt-12">
-          <h2 className="text-3xl md:text-5xl font-light mb-6">The Kormyx <span className="font-medium">Synergy.</span></h2>
-          <p className="text-white/60 text-lg leading-relaxed max-w-3xl mx-auto mb-16">
+        <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto text-left mt-12">
+          <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">The Kormyx <span className="font-medium">Synergy.</span></h2>
+          <p className="text-white/60 text-lg leading-relaxed max-w-3xl mb-16 text-left">
             We don't treat them as separate channels. Kormyx feeds the search intent data harvested from your Paid Ads directly into our Technical SEO roadmap, creating a closed-loop system of algorithm domination.
           </p>
 
@@ -126,9 +126,9 @@ const PaidAdsSeo = () => {
 
         {/* Inquiry Form */}
         <section id="inquiry" className="py-32 px-6 md:px-12 max-w-4xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Dominate <span className="font-medium">Search.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Ready to scale your traffic and lower your CAC? Submit your details below for a Kormyx account audit.</p>
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Dominate <span className="font-medium">Search.</span></h2>
+            <p className="text-white/60 max-w-2xl text-left">Ready to scale your traffic and lower your CAC? Submit your details below for a Kormyx account audit.</p>
           </div>
 
           <div className="bg-[#0A0A0A] p-8 md:p-12 border border-white/5 shadow-2xl">
@@ -193,7 +193,7 @@ const PaidAdsSeo = () => {
                 Request Audit
               </button>
               {formStatus && (
-                <p className="text-sm font-medium text-[#E8B84A] text-center mt-2">{formStatus}</p>
+                <p className="text-sm font-medium text-white text-left mt-2">{formStatus}</p>
               )}
             </form>
           </div>
@@ -201,8 +201,8 @@ const PaidAdsSeo = () => {
 
         {/* FAQs Section */}
         <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
-           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Frequently Asked <span className="font-medium">Questions.</span></h2>
+           <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Frequently Asked <span className="font-medium">Questions.</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, index) => (

@@ -25,11 +25,11 @@ const Schedule = () => {
       />
       <Navbar />
       <main className="flex-1 pt-32 pb-24">
-        <div className="max-w-4xl mx-auto px-6 text-center mb-12">
-          <h1 className="text-5xl md:text-7xl font-light tracking-tight mb-6">
+        <div className="max-w-4xl mx-auto px-6 text-left mb-12">
+          <h1 className="text-5xl md:text-7xl font-light tracking-tight mb-6 text-left">
             Let's Talk Strategy
           </h1>
-          <p className="text-lg text-gray-600 font-light max-w-2xl mx-auto mb-10">
+          <p className="text-lg text-gray-600 font-light max-w-2xl mb-10 text-left">
             Schedule a discovery call with our team to discuss how Kormyx can elevate your digital presence.
           </p>
           
@@ -44,16 +44,16 @@ const Schedule = () => {
         
         {/* Creative Integration Container */}
         <div className="max-w-5xl mx-auto px-6">
-          <div className="bg-[#f8f9fa] rounded-3xl p-4 shadow-2xl border border-gray-100 overflow-hidden relative min-h-[400px] flex items-center justify-center">
+          <div className="bg-[#f8f9fa] rounded-3xl p-8 shadow-2xl border border-gray-100 overflow-hidden relative min-h-[400px] flex items-center justify-start">
             
             {/* Logo background decoration */}
-            <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-gray-200/50 to-transparent pointer-events-none flex justify-center items-center">
+            <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-gray-200/50 to-transparent pointer-events-none flex justify-start items-center p-8">
                <h2 className="text-gray-300 text-8xl md:text-[150px] font-black tracking-tighter opacity-30 select-none">KORMYX</h2>
             </div>
             
-            <div className="relative z-10 text-center">
-              <h3 className="text-3xl font-light mb-4">Ready to accelerate your growth?</h3>
-              <p className="text-gray-500 max-w-md mx-auto mb-8">
+            <div className="relative z-10 text-left">
+              <h3 className="text-3xl font-light mb-4 text-left">Ready to accelerate your growth?</h3>
+              <p className="text-gray-500 max-w-md mb-8 text-left">
                 Our experts are ready to dive deep into your business requirements and provide tailored solutions.
               </p>
               <button 

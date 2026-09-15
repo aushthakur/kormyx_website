@@ -141,7 +141,7 @@ const AppDevelopment = () => {
       <main className="pb-24">
         
         {/* Hero Section */}
-        <section className="relative w-full min-h-screen flex flex-col justify-center items-center text-center px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
+        <section className="relative w-full min-h-screen flex flex-col justify-center items-start text-left px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
           {/* Background Video */}
           <div className="absolute inset-0 w-full h-full">
             <video 
@@ -156,11 +156,11 @@ const AppDevelopment = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
           </div>
           
-          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0">
-            <h1 className="text-4xl md:text-7xl font-light tracking-tight mb-8">
+          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0 text-left">
+            <h1 className="text-4xl md:text-7xl font-light tracking-tight mb-8 text-left">
               Mobile Applications Engineered <br className="hidden md:block"/> for <span className="font-medium">Market Dominance</span>
             </h1>
-            <p className="text-lg md:text-2xl text-white/60 max-w-4xl mx-auto font-light leading-relaxed mb-12">
+            <p className="text-lg md:text-2xl text-white/60 max-w-4xl font-light leading-relaxed mb-12 text-left">
               Kormyx designs and deploys ultra-fast, native-feeling mobile experiences. We don't just build apps; we create digital ecosystems that live in the pockets of millions.
             </p>
             <button 
@@ -170,10 +170,10 @@ const AppDevelopment = () => {
               Calculate Project Cost
             </button>
 
-            <div className="mt-2 flex flex-col items-center justify-center w-full max-w-2xl mx-auto">
-              <p className="text-xs uppercase tracking-widest text-white/40 mb-4">Fast-Track Your App Idea</p>
-              <form onSubmit={handleQuickSubmit} className="w-full flex flex-col gap-3">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div className="mt-2 flex flex-col items-start justify-start w-full max-w-2xl text-left">
+              <p className="text-xs uppercase tracking-widest text-white/40 mb-4 text-left">Fast-Track Your App Idea</p>
+              <form onSubmit={handleQuickSubmit} className="w-full flex flex-col gap-3 text-left">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-left">
                   <input 
                     type="text" 
                     required
@@ -219,50 +219,50 @@ const AppDevelopment = () => {
         </section>
 
         {/* Content Section: Architecture */}
-        <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Mobile-First <span className="font-medium">Architectures.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto text-lg">Every Kormyx application is built on a foundation of performance, security, and scalability.</p>
+        <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto text-left">
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Mobile-First <span className="font-medium">Architectures.</span></h2>
+            <p className="text-white/60 max-w-2xl text-lg text-left">Every Kormyx application is built on a foundation of performance, security, and scalability.</p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
+            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1 text-left">
               <Smartphone size={32} className="mb-6 opacity-80" />
-              <h3 className="text-xl font-medium mb-3">Native Performance</h3>
-              <p className="text-white/50 text-sm leading-relaxed">Whether React Native or Swift, we achieve 60fps animations and instant interaction response times.</p>
+              <h3 className="text-xl font-medium mb-3 text-left">Native Performance</h3>
+              <p className="text-white/50 text-sm leading-relaxed text-left">Whether React Native or Swift, we achieve 60fps animations and instant interaction response times.</p>
             </div>
-            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1">
+            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1 text-left">
               <Layers size={32} className="mb-6 opacity-80" />
-              <h3 className="text-xl font-medium mb-3">Offline-First</h3>
-              <p className="text-white/50 text-sm leading-relaxed">Sophisticated local caching and background syncing ensure your app works flawlessly without a connection.</p>
+              <h3 className="text-xl font-medium mb-3 text-left">Offline-First</h3>
+              <p className="text-white/50 text-sm leading-relaxed text-left">Sophisticated local caching and background syncing ensure your app works flawlessly without a connection.</p>
             </div>
-            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1">
+            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1 text-left">
               <ShieldCheck size={32} className="mb-6 opacity-80" />
-              <h3 className="text-xl font-medium mb-3">Bank-Grade Security</h3>
-              <p className="text-white/50 text-sm leading-relaxed">Encrypted local storage, biometric auth, and secure API gateways protect your users unconditionally.</p>
+              <h3 className="text-xl font-medium mb-3 text-left">Bank-Grade Security</h3>
+              <p className="text-white/50 text-sm leading-relaxed text-left">Encrypted local storage, biometric auth, and secure API gateways protect your users unconditionally.</p>
             </div>
-            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1">
+            <div className="bg-[#0A0A0A] border border-white/5 p-8 hover:border-white/20 transition-all hover:-translate-y-1 text-left">
               <Zap size={32} className="mb-6 opacity-80" />
-              <h3 className="text-xl font-medium mb-3">API Ecosystems</h3>
-              <p className="text-white/50 text-sm leading-relaxed">Seamlessly integrate with Stripe, Mapbox, Firebase, and proprietary backend services.</p>
+              <h3 className="text-xl font-medium mb-3 text-left">API Ecosystems</h3>
+              <p className="text-white/50 text-sm leading-relaxed text-left">Seamlessly integrate with Stripe, Mapbox, Firebase, and proprietary backend services.</p>
             </div>
           </div>
         </section>
 
         {/* Cost Estimation Calculator Section */}
-        <section id="calculator" className="py-24 px-6 md:px-12 max-w-5xl mx-auto border-t border-white/10">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Transparent <span className="font-medium">Pricing.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Determine the baseline investment required to engineer your mobile application.</p>
+        <section id="calculator" className="py-24 px-6 md:px-12 max-w-5xl mx-auto border-t border-white/10 text-left">
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Transparent <span className="font-medium">Pricing.</span></h2>
+            <p className="text-white/60 max-w-2xl text-left">Determine the baseline investment required to engineer your mobile application.</p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 text-left">
             {/* Calculator Controls */}
-            <div className="space-y-10">
+            <div className="space-y-10 text-left">
               
               {/* Platform */}
-              <div>
-                <label className="block text-xs uppercase tracking-widest text-white/50 mb-4">Target Platform</label>
+              <div className="text-left">
+                <label className="block text-xs uppercase tracking-widest text-white/50 mb-4 text-left">Target Platform</label>
                 <div className="grid grid-cols-3 gap-1 bg-[#111] p-1 rounded-sm">
                   {['iOS', 'Android', 'Cross-Platform'].map((type) => {
                     const value = type.toLowerCase().replace('-', '');
@@ -281,8 +281,8 @@ const AppDevelopment = () => {
               </div>
 
               {/* Screens */}
-              <div>
-                <label className="block text-xs uppercase tracking-widest text-white/50 mb-4">Complexity (Screens/Flows)</label>
+              <div className="text-left">
+                <label className="block text-xs uppercase tracking-widest text-white/50 mb-4 text-left">Complexity (Screens/Flows)</label>
                 <div className="flex bg-[#111] p-1 rounded-sm">
                   {['1-5', '5-15', '15+'].map((scale) => (
                     <button
@@ -297,8 +297,8 @@ const AppDevelopment = () => {
               </div>
 
               {/* Security/Auth */}
-              <div>
-                <label className="block text-xs uppercase tracking-widest text-white/50 mb-4">Security & Authentication</label>
+              <div className="text-left">
+                <label className="block text-xs uppercase tracking-widest text-white/50 mb-4 text-left">Security & Authentication</label>
                 <div className="flex bg-[#111] p-1 rounded-sm">
                   {['Standard', 'Biometrics', 'Enterprise'].map((fidelity) => (
                     <button
@@ -312,7 +312,7 @@ const AppDevelopment = () => {
                 </div>
               </div>
 
-              <div className="mt-12 p-6 bg-black border border-white/10 text-center">
+              <div className="mt-12 p-6 bg-black border border-white/10 text-left">
                  <p className="text-xs uppercase tracking-widest text-white/50 mb-2">Estimated Investment</p>
                  <div className="text-xl sm:text-2xl md:text-4xl font-light whitespace-nowrap">
                    {formatCurrency(estimatedCost.min)} - {formatCurrency(estimatedCost.max)}
@@ -321,13 +321,13 @@ const AppDevelopment = () => {
             </div>
 
             {/* Inquiry Form */}
-            <div>
-              <p className="text-white/50 mb-8 text-sm">Submit your app requirements below and our lead mobile engineers will get back to you within 24 hours.</p>
+            <div className="text-left">
+              <p className="text-white/50 mb-8 text-sm text-left">Submit your app requirements below and our lead mobile engineers will get back to you within 24 hours.</p>
               
-              <form onSubmit={handleSubmit} className="flex flex-col gap-6">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2">Full Name</label>
+              <form onSubmit={handleSubmit} className="flex flex-col gap-6 text-left">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                  <div className="text-left">
+                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2 text-left">Full Name</label>
                     <input 
                       type="text" 
                       required
@@ -336,8 +336,8 @@ const AppDevelopment = () => {
                       className="w-full bg-white/5 border border-white/10 px-4 py-3 text-white focus:outline-none focus:border-white/50 transition-colors"
                     />
                   </div>
-                  <div>
-                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2">Work Email</label>
+                  <div className="text-left">
+                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2 text-left">Work Email</label>
                     <input 
                       type="email" 
                       required
@@ -347,9 +347,9 @@ const AppDevelopment = () => {
                     />
                   </div>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2">Company Name</label>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                  <div className="text-left">
+                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2 text-left">Company Name</label>
                     <input 
                       type="text" 
                       required
@@ -358,8 +358,8 @@ const AppDevelopment = () => {
                       className="w-full bg-white/5 border border-white/10 px-4 py-3 text-white focus:outline-none focus:border-white/50 transition-colors"
                     />
                   </div>
-                  <div>
-                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2">Mobile Number</label>
+                  <div className="text-left">
+                    <label className="block text-xs uppercase tracking-widest text-white/50 mb-2 text-left">Mobile Number</label>
                     <input 
                       type="tel" 
                       required
@@ -369,8 +369,8 @@ const AppDevelopment = () => {
                     />
                   </div>
                 </div>
-                <div>
-                  <label className="block text-xs uppercase tracking-widest text-white/50 mb-2">App Details</label>
+                <div className="text-left">
+                  <label className="block text-xs uppercase tracking-widest text-white/50 mb-2 text-left">Project Details</label>
                   <textarea 
                     required
                     rows="4"
@@ -385,7 +385,7 @@ const AppDevelopment = () => {
                   Submit Inquiry
                 </button>
                 {formStatus && (
-                  <p className="text-sm font-medium text-[#E8B84A] text-center mt-2">{formStatus}</p>
+                  <p className="text-sm font-medium text-white text-left mt-2">{formStatus}</p>
                 )}
               </form>
             </div>
@@ -393,9 +393,9 @@ const AppDevelopment = () => {
         </section>
 
         {/* FAQs Section */}
-        <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
-           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Frequently Asked <span className="font-medium">Questions.</span></h2>
+        <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10 text-left">
+           <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Frequently Asked <span className="font-medium">Questions.</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, index) => (

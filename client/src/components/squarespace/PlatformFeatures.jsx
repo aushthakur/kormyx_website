@@ -19,7 +19,7 @@ const PlatformFeatures = () => {
       overlay: (
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-black/80 backdrop-blur-md p-4 rounded-xl text-white border border-white/20 shadow-2xl">
            <div className="flex gap-2 items-center mb-2">
-             <div className="w-4 h-4 bg-gradient-to-tr from-orange-400 to-pink-500 rounded-full"></div>
+             <div className="w-4 h-4 bg-white/60 rounded-full"></div>
              <p className="text-xs font-medium">Generating Layout...</p>
            </div>
            <div className="h-1 w-full bg-white/20 rounded-full overflow-hidden">

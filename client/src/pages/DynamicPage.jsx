@@ -32,25 +32,25 @@ const DynamicPage = () => {
       <main className="flex-1 flex flex-col pt-24 relative overflow-hidden">
         
         {/* Ambient Background Glows */}
-        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-blue-500/10 rounded-full blur-[150px] pointer-events-none mix-blend-screen"></div>
-        <div className="absolute bottom-[-10%] right-[-10%] w-[30%] h-[50%] bg-purple-500/10 rounded-full blur-[150px] pointer-events-none mix-blend-screen"></div>
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-white/5 rounded-full blur-[150px] pointer-events-none"></div>
+        <div className="absolute bottom-[-10%] right-[-10%] w-[30%] h-[50%] bg-white/5 rounded-full blur-[150px] pointer-events-none"></div>
 
-        <div className="max-w-7xl mx-auto px-6 md:px-12 w-full pt-20 pb-32 flex flex-col items-center justify-center text-center relative z-10 min-h-[60vh]">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 w-full pt-20 pb-32 flex flex-col items-start justify-center text-left relative z-10 min-h-[60vh]">
           
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-md mb-8 animate-fade-up" style={{ animationDelay: '0.1s' }}>
             <Sparkles size={14} className="text-gray-400" />
             <span className="text-xs font-semibold tracking-widest text-gray-300 uppercase">{category}</span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-serif font-medium tracking-tight mb-8 animate-fade-up" style={{ animationDelay: '0.2s' }}>
+          <h1 className="text-5xl md:text-7xl font-serif font-medium tracking-tight mb-8 animate-fade-up text-left" style={{ animationDelay: '0.2s' }}>
             {title}
           </h1>
 
-          <p className="text-xl md:text-2xl text-white/50 max-w-2xl leading-relaxed mb-12 animate-fade-up font-light" style={{ animationDelay: '0.3s' }}>
+          <p className="text-xl md:text-2xl text-white/50 max-w-2xl leading-relaxed mb-12 animate-fade-up font-light text-left" style={{ animationDelay: '0.3s' }}>
             We're currently crafting the ultimate experience for this page. Check back soon for cutting-edge updates.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center gap-6 animate-fade-up" style={{ animationDelay: '0.4s' }}>
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 animate-fade-up text-left" style={{ animationDelay: '0.4s' }}>
             <Link to="/" className="bg-white text-black px-8 py-4 rounded-sm text-sm font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors flex items-center gap-2">
               Return Home <ArrowRight size={16} />
             </Link>

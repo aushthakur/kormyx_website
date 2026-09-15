@@ -143,7 +143,7 @@ const WebDevelopment = () => {
       <main className="pb-24">
         
         {/* Hero Section */}
-        <section className="relative w-full min-h-screen flex flex-col justify-center items-center text-center px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
+        <section className="relative w-full min-h-screen flex flex-col justify-center items-start text-left px-6 md:px-12 pt-32 pb-16 md:pt-40 md:pb-24 overflow-hidden">
           {/* Background Video */}
           <div className="absolute inset-0 w-full h-full">
             <video 
@@ -158,11 +158,11 @@ const WebDevelopment = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
           </div>
           
-          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0">
-            <h1 className="text-4xl md:text-7xl font-light tracking-tight mb-8">
+          <div className="relative z-10 animate-fade-up max-w-7xl mx-auto w-full mt-8 md:mt-0 text-left">
+            <h1 className="text-4xl md:text-7xl font-light tracking-tight mb-8 text-left">
               Digital Experiences That <span className="font-medium">Define Brands</span>
             </h1>
-            <p className="text-lg md:text-2xl text-white/60 max-w-4xl mx-auto font-light leading-relaxed mb-12">
+            <p className="text-lg md:text-2xl text-white/60 max-w-4xl font-light leading-relaxed mb-12 text-left">
               We design and develop high-performance websites engineered for speed, conversion, and global scale. No templates. Just raw performance and breathtaking aesthetics.
             </p>
             <button 
@@ -172,10 +172,10 @@ const WebDevelopment = () => {
               Start Your Project
             </button>
 
-            <div className="mt-2 flex flex-col items-center justify-center w-full max-w-2xl mx-auto">
-              <p className="text-xs uppercase tracking-widest text-white/40 mb-4">Or get started instantly</p>
-              <form onSubmit={handleQuickSubmit} className="w-full flex flex-col gap-3">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div className="mt-2 flex flex-col items-start justify-start w-full max-w-2xl text-left">
+              <p className="text-xs uppercase tracking-widest text-white/40 mb-4 text-left">Or get started instantly</p>
+              <form onSubmit={handleQuickSubmit} className="w-full flex flex-col gap-3 text-left">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-left">
                   <input 
                     type="text" 
                     required
@@ -245,21 +245,21 @@ const WebDevelopment = () => {
               </ul>
             </div>
             <div className="grid grid-cols-2 gap-4">
-               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-center text-center h-48">
-                 <h4 className="text-4xl font-light mb-2">99%</h4>
-                 <p className="text-xs text-white/50 uppercase tracking-widest">Lighthouse Score</p>
+               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-start text-left h-48">
+                 <h4 className="text-4xl font-light mb-2 text-left">99%</h4>
+                 <p className="text-xs text-white/50 uppercase tracking-widest text-left">Lighthouse Score</p>
                </div>
-               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-center text-center h-48 mt-8">
-                 <h4 className="text-4xl font-light mb-2">150ms</h4>
-                 <p className="text-xs text-white/50 uppercase tracking-widest">Global TTFB</p>
+               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-start text-left h-48 mt-8">
+                 <h4 className="text-4xl font-light mb-2 text-left">150ms</h4>
+                 <p className="text-xs text-white/50 uppercase tracking-widest text-left">Global TTFB</p>
                </div>
-               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-center text-center h-48">
-                 <h4 className="text-4xl font-light mb-2">3x</h4>
-                 <p className="text-xs text-white/50 uppercase tracking-widest">Conversion Uplift</p>
+               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-start text-left h-48">
+                 <h4 className="text-4xl font-light mb-2 text-left">3x</h4>
+                 <p className="text-xs text-white/50 uppercase tracking-widest text-left">Conversion Uplift</p>
                </div>
-               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-center text-center h-48 mt-8">
-                 <h4 className="text-4xl font-light mb-2">100%</h4>
-                 <p className="text-xs text-white/50 uppercase tracking-widest">Custom Built</p>
+               <div className="bg-[#111] p-8 border border-white/5 hover:border-white/20 transition-colors flex flex-col justify-center items-start text-left h-48 mt-8">
+                 <h4 className="text-4xl font-light mb-2 text-left">100%</h4>
+                 <p className="text-xs text-white/50 uppercase tracking-widest text-left">Custom Built</p>
                </div>
             </div>
           </div>
@@ -267,10 +267,10 @@ const WebDevelopment = () => {
 
         {/* Case Studies Section */}
         <section className="py-24 px-6 md:px-12 bg-white text-black relative z-20 shadow-[0_-50px_150px_40px_rgba(255,255,255,0.05)]">
-          <div className="max-w-7xl mx-auto">
-            <div className="text-center mb-20">
-              <h2 className="text-3xl md:text-5xl font-light mb-6">Proven <span className="font-medium">Excellence.</span></h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">Explore how we've transformed digital presence into tangible business value for global enterprises.</p>
+          <div className="max-w-7xl mx-auto text-left">
+            <div className="text-left mb-20">
+              <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Proven <span className="font-medium">Excellence.</span></h2>
+              <p className="text-gray-600 max-w-2xl text-left">Explore how we've transformed digital presence into tangible business value for global enterprises.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -320,10 +320,10 @@ const WebDevelopment = () => {
         </section>
 
         {/* Cost Estimation Calculator Section */}
-        <section id="calculator" className="py-24 px-6 md:px-12 max-w-5xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Transparent <span className="font-medium">Pricing.</span></h2>
-            <p className="text-white/60 max-w-2xl mx-auto">No hidden fees. Use our interactive estimator to gauge the investment required for your custom web development project.</p>
+        <section id="calculator" className="py-24 px-6 md:px-12 max-w-5xl mx-auto text-left">
+          <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Transparent <span className="font-medium">Pricing.</span></h2>
+            <p className="text-white/60 max-w-2xl text-left">No hidden fees. Use our interactive estimator to gauge the investment required for your custom web development project.</p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
@@ -382,7 +382,7 @@ const WebDevelopment = () => {
                 </div>
               </div>
 
-              <div className="mt-12 p-6 bg-black border border-white/10 text-center">
+              <div className="mt-12 p-6 bg-black border border-white/10 text-left">
                  <p className="text-xs uppercase tracking-widest text-white/50 mb-2">Estimated Investment</p>
                  <div className="text-xl sm:text-2xl md:text-4xl font-light whitespace-nowrap">
                    {formatCurrency(estimatedCost.min)} - {formatCurrency(estimatedCost.max)}
@@ -455,7 +455,7 @@ const WebDevelopment = () => {
                   Submit Inquiry
                 </button>
                 {formStatus && (
-                  <p className="text-sm font-medium text-[#E8B84A] text-center mt-2">{formStatus}</p>
+                  <p className="text-sm font-medium text-white text-left mt-2">{formStatus}</p>
                 )}
               </form>
             </div>
@@ -463,9 +463,9 @@ const WebDevelopment = () => {
         </section>
 
         {/* FAQs Section */}
-        <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10">
-           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-6">Frequently Asked <span className="font-medium">Questions.</span></h2>
+        <section className="py-24 px-6 md:px-12 max-w-4xl mx-auto border-t border-white/10 text-left">
+           <div className="text-left mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-6 text-left">Frequently Asked <span className="font-medium">Questions.</span></h2>
           </div>
           <div className="space-y-4">
             {faqs.map((faq, index) => (

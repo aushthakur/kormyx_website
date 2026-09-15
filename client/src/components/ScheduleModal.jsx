@@ -154,14 +154,14 @@ const ScheduleModal = ({ isOpen, onClose }) => {
             {status === 'success' ? (
               <motion.div 
                 initial={{ opacity: 0 }} animate={{ opacity: 1 }}
-                className="flex flex-col items-center justify-center h-full text-center py-12"
+                className="flex flex-col items-start justify-center h-full text-left py-12"
               >
                 <div className="w-24 h-24 bg-white/5 border border-white/10 rounded-full flex items-center justify-center mb-8 relative">
                   <div className="absolute inset-0 bg-white/10 rounded-full animate-ping opacity-20"></div>
                   <CalendarPlus size={40} className="text-white" />
                 </div>
-                <h3 className="text-4xl font-light mb-4">Slot Secured.</h3>
-                <p className="text-white/60 mb-10 max-w-sm mx-auto">Your strategy session has been booked. A calendar invite has been dispatched to {formData.email}.</p>
+                <h3 className="text-4xl font-light mb-4 text-left">Slot Secured.</h3>
+                <p className="text-white/60 mb-10 max-w-sm text-left">Your strategy session has been booked. A calendar invite has been dispatched to {formData.email}.</p>
                 
                 <a 
                   href={generateCalendarUrl()} 
@@ -189,7 +189,7 @@ const ScheduleModal = ({ isOpen, onClose }) => {
                               <span className="font-bold text-white">{srv.service}</span>
                               <span className="text-white/50 text-xs ml-2">({srv.subService})</span>
                             </div>
-                            <button type="button" onClick={() => handleRemoveService(idx)} className="text-red-400 hover:text-red-300">
+                            <button type="button" onClick={() => handleRemoveService(idx)} className="text-white/60 hover:text-white">
                               <X size={14} />
                             </button>
                           </div>
@@ -314,7 +314,7 @@ const ScheduleModal = ({ isOpen, onClose }) => {
                 </div>
 
                 {status === 'error' && (
-                  <p className="text-red-400 text-sm mt-4">System error. Please try again or contact support.</p>
+                  <p className="text-white/80 text-sm mt-4">System error. Please try again or contact support.</p>
                 )}
 
                 <button 

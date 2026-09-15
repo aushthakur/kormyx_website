@@ -74,14 +74,14 @@ const TiltCard = ({ videoSrc, centerElement, title, description, buttonText, onC
 
         {/* Bottom Content */}
         <div 
-          className="absolute bottom-0 w-full p-10 flex flex-col items-center text-center z-20 transition-transform duration-300 pointer-events-none"
+          className="absolute bottom-0 w-full p-10 flex flex-col items-start text-left z-20 transition-transform duration-300 pointer-events-none"
           style={{ transform: isHovering ? 'translateZ(40px)' : 'translateZ(0)' }}
         >
-          <span className="text-white font-semibold text-sm mb-3 tracking-wide">{title}</span>
-          <p className="text-white/70 text-sm md:text-base mb-8 max-w-sm">
+          <span className="text-white font-semibold text-sm mb-3 tracking-wide text-left">{title}</span>
+          <p className="text-white/70 text-sm md:text-base mb-8 max-w-sm text-left">
             {description}
           </p>
-          <button className="flex items-center gap-2 text-white font-semibold text-lg hover:text-[#E8B84A] transition-colors pointer-events-auto">
+          <button className="flex items-center gap-2 text-white font-semibold text-lg hover:text-white/70 transition-colors pointer-events-auto">
             {buttonText} <ArrowRight size={20} />
           </button>
         </div>
@@ -100,16 +100,16 @@ const GettingStarted = () => {
   };
 
   return (
-    <section className="pt-12 pb-24 bg-[#FAFAFA] relative overflow-hidden">
-      {/* Background Glow similar to screenshot */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[80%] bg-[#E8B84A]/10 rounded-full blur-[140px] pointer-events-none"></div>
+    <section className="pt-12 pb-24 bg-[#FAFAFA] relative overflow-hidden text-left">
+      {/* Background Glow */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[80%] bg-black/5 rounded-full blur-[140px] pointer-events-none"></div>
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-medium text-black mb-4 tracking-tight">
+      <div className="max-w-7xl mx-auto px-6 relative z-10 text-left">
+        <div className="text-left mb-16">
+          <h2 className="text-4xl md:text-5xl font-medium text-black mb-4 tracking-tight text-left">
             Getting started has never been easier
           </h2>
-          <p className="text-gray-600 text-lg">
+          <p className="text-gray-600 text-lg text-left">
             No experience required.
           </p>
         </div>
