@@ -30,6 +30,8 @@ function addUrl(loc, priority = '0.8', changefreq = 'weekly', lastmod = TODAY) {
 // 1. Core Pages
 addUrl('/', '1.0', 'daily');
 addUrl('/company/about', '0.8', 'monthly');
+addUrl('/privacy-policy', '0.7', 'monthly');
+addUrl('/terms-of-service', '0.7', 'monthly');
 addUrl('/schedule', '0.9', 'monthly');
 addUrl('/blog', '0.9', 'weekly');
 
