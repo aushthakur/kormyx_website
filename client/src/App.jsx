@@ -13,6 +13,7 @@ import ContentCreation from './pages/ContentCreation';
 import DigitalMarketing from './pages/DigitalMarketing';
 import PaidAdsSeo from './pages/PaidAdsSeo';
 import BlogPost from './pages/BlogPost';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 import LocationDirectory from './pages/LocationDirectory';
 import DelhiNCRHub from './pages/DelhiNCRHub';
 import LocationPage from './pages/LocationPage';
@@ -52,6 +53,8 @@ function App() {
       <Route path="/blog" element={<Blog />} />
       <Route path="/blog/:id" element={<BlogPost />} />
       <Route path="/company/about" element={<About />} />
+      <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+      <Route path="/privacy" element={<PrivacyPolicy />} />
       <Route path="/services/saas-development" element={<SaasDevelopment />} />
       <Route path="/services/website-development" element={<WebDevelopment />} />
       <Route path="/services/app-development" element={<AppDevelopment />} />

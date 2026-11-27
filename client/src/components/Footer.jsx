@@ -258,7 +258,7 @@ const Footer = () => {
         {/* Legal Links */}
         <div className="flex flex-wrap items-center gap-4 md:gap-8 text-left">
            <a href="#" className="text-xs text-white/60 hover:text-white transition-colors">Terms</a>
-           <a href="#" className="text-xs text-white/60 hover:text-white transition-colors">Privacy</a>
+           <Link to="/privacy-policy" className="text-xs text-white/60 hover:text-white transition-colors">Privacy</Link>
            <a href="#" className="text-xs text-white/60 hover:text-white transition-colors">Security Measures</a>
            <a href="/sitemap.xml" className="text-xs text-white/60 hover:text-white transition-colors">Sitemap</a>
            <span className="text-xs text-white/40">&copy; 2003-{new Date().getFullYear()} Kormyx, Inc.</span>
